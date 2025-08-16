@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Empire site web</title>
+<link rel="stylesheet" href="style.css">
+<link rel="apple-touch-icon" href="empirelogo.png">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <h1>Empire 🏰</h1>
+    <ul>
+      <li><a href="#home">Accueil</a></li>
+      <li><a href="#apply">Candidature</a></li>
+      <li><a href="#creators">Créateurs</a></li>
+    </ul>
+  </nav>
+
+  <!-- ACCUEIL -->
+  <section id="home" class="home">
+    <h2>Bienvenue sur Empire</h2>
+    <p>Un projet communautaire ouvert à tous.</p>
+  </section>
+
+  <!-- FORMULAIRE -->
+  <section id="apply" class="apply">
+    <h2>Candidature Empire 🏰</h2>
+    <form id="applyForm">
+      <input type="text" name="pseudo" placeholder="Ton nom IRL" required>
+      <input type="number" name="age" placeholder="Ton âge" required>
+      <input type="text" name="discord" placeholder="Ton pseudo Discord" required>
+      <textarea name="motivation" placeholder="Pourquoi voulez-vous devenir modérateur, Sur le serveur Empire ?" required></textarea>
+      <textarea name="experience" placeholder="Quelle est votre expérience en modération ?" required></textarea>
+      <textarea name="temps" placeholder="Horaires de disponibilité:.." required></textarea>
+      <textarea name="qualite" placeholder="Quelles sont tes qualités principales ?" required></textarea>
+      <textarea name="defaut" placeholder="Quels sont tes défauts ?" required></textarea>
+      <textarea name="competence" placeholder="Comment réagiriez-vous face à un spam massif ?" required></textarea>
+      <textarea name="role" placeholder="Que feriez-vous si un membre vous insulte ?" required></textarea>
+      <textarea name="equipes" placeholder="Acceptez-vous d’être formé si nécessaire ?" required></textarea>
+      <textarea name="probleme" placeholder="Comment gères-tu un conflit ou un problème ?" required></textarea>
+      <textarea name="rp" placeholder="Seriez-vous impartial en cas de sanction d’un ami ?" required></textarea>
+      <textarea name="regle" placeholder="Accepteras-tu de respecter toutes les règles du serveur ?" required></textarea>
+      <textarea name="autre" placeholder="Veux-tu ajouter quelque chose d'autre ?" required></textarea>
+      <button type="submit">Envoyer</button>
+    </form>
+  </section>
+
+  <!-- CREATEURS -->
+  <section id="creators" class="creators">
+    <h2>Créateurs</h2>
+    <div class="creator-card">
+      <h3>MJCookiee</h3>
+      <p>Fondateur</p>
+    </div>
+    <div class="creator-card">
+      <h3>MJCookie</h3>
+      <p>Développeur</p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

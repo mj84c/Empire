@@ -1,0 +1,120 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0a0a0a;
+  color: rgb(0, 255, 213);
+  line-height: 1.6;
+}
+
+/* NAVBAR */
+.navbar {
+  background: #111;
+  color: red;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar h1 {
+  color: red;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: rgb(17, 0, 255);
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: red;
+}
+
+/* SECTIONS */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* HOME */
+.home {
+  background: linear-gradient(to right, #111, #1a1a1a);
+  padding: 100px 20px;
+}
+
+/* FORMULAIRE */
+.apply form {
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: #1a1a1a;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px red;
+}
+
+.apply input,
+.apply textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background: #111;
+  color: rgb(245, 0, 192);
+}
+
+.apply textarea {
+  min-height: 80px;
+  resize: none;
+}
+
+.apply button {
+  padding: 12px;
+  background: red;
+  color: rgb(0, 0, 0);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.apply button:hover {
+  background: darkred;
+}
+
+/* CREATEURS */
+.creators {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.creator-card {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 10px;
+  width: 200px;
+  box-shadow: 0 0 10px red;
+  transition: 0.3s;
+}
+
+.creator-card:hover {
+  transform: scale(1.05);
+}
